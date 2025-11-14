@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Force Video Controls",
+  "version": "1.0",
+  "description": "Força a exibição de controles em todos os vídeos",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ],
+  "permissions": []
+}
